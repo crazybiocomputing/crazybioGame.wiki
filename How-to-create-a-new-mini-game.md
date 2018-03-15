@@ -1,7 +1,7 @@
 # 
 ## 1. Storyboard
 
-A mini-game is described in a single JSON file termed 'storyboard.json'. This file is an array of various objects belonging to one of these five categories (called `class`, here):
+A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects belonging to one of these five categories (called `class`, here):
 - scene
 - item
 - target
