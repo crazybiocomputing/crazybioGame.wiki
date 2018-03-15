@@ -38,14 +38,42 @@ using the following layout.
 
 | Popup Layout |
 |---|
-| A popup contains (i) description, (ii) content, and (iii) graphics |
-|[[images/popup.png|alt=Example of popup window]]|
+| A popup contains a maximum of three sub-sections corresponding to the (i) description, (ii) content, and (iii) graphics |
+
 
 ## 2. Objects in the storyboard
 
 ### 2.1. Scene
 
-The `scene` is composed of `children` corresponding to clickable areas and links
+The `scene` is composed of `children` corresponding to clickable areas. Each area is defined by two properties:
+- `id` - The object identifier called when the user clicks in the area
+- `click` - The area is defined as an array where the first element is the letter **"C"** (for circle) **"R"** (for rectangle) and **P** (for polygon). Depending of the geometry type, the other elements of the area is:
+   - A circle `["C",x,y,radius]`
+   - A rectangle `["R",x,y,width,height]`
+   - A polygon `["P",x0,y0,x1,y1,..., xn,yn]`
+
+For example, in this code, we are defined in the scene, two circle areas calling respectively the `id` 12 and 24.
+
+```javascript
+{
+  "id": 1,
+  "class":"scene",
+  "description": "A locked room",
+  "graphics": {
+    "path": "assets/background.jpg"
+  },
+  "children": [
+    {
+      "id": 12,
+      "click": ["C",100,120,20]
+    },
+    {
+      "id": 24,
+      "click": ["C",80,270,10]
+    }
+  ]
+}
+```
 
 ### 2.2. Item
 
