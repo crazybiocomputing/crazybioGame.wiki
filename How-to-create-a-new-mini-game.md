@@ -26,13 +26,12 @@ Each object is defined by a unique ID and _at minima_ contains:
 }
 ```
 
-Except the `scene`, all the objects are displayed in a popup window containing three parts:
-- a description ( a single line of text)
+Except the `scene`, all the objects are displayed in a popup window containing a maximum of three parts:
+- a description ( **mandatory** - a single line of text)
 - an optional content section 
 - an optional image 
 
 using the following layout.
-
 
 [[images/popup.png|alt=Example of popup window]]
 
@@ -88,8 +87,12 @@ The `target` is an object that can interact with an `item`.
 The `machine` is an interactive object triggering an action.
 
 There are several sub-categories used in the mini-games:
-- form (using a syntax similar to the MOODLE Gap Fill)
-- 
+- `download`
+- `form` - using a syntax similar to the [MOODLE Gap Fill](https://docs.moodle.org/34/en/Gapfill_question_type)
+
+#### 2.4.1. download
+
+This `machine` opens a popup window to download data (an image for Image Processing mini-games or a sequence in bioinformatics) that must be processed locally with dedicated softwares.
 
 ### 2.5. Lock
 
