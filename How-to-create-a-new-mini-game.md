@@ -15,7 +15,7 @@ Each object is defined by a unique ID and _at minima_ contains:
 - a graphics section
 
 
-```JSON
+```javascript
 {
   "id": 12,
   "class":"item",
@@ -26,19 +26,21 @@ Each object is defined by a unique ID and _at minima_ contains:
 }
 ```
 
-Except the `scene`, all the objects are displayed as a popup window containing three parts:
+Except the `scene`, all the objects are displayed in a popup window containing three parts:
 - a description ( a single line of text)
 - an optional content section 
 - an optional image 
 
-with the following layout.
+using the following layout.
 
-| Figure | 
-|---| 
-| [[images/popup.png|alt=Example of popup window]] | 
-| *Popup Layout* - contains description, content, and graphics |
 
- 
+[[images/popup.png|alt=Example of popup window]]
+
+| Popup Layout |
+|---|
+| A popup contains (i) description, (ii) content, and (iii) graphics |
+|[[images/popup.png|alt=Example of popup window]]|
+
 ## 2. Objects in the storyboard
 
 ### 2.1. Scene
