@@ -31,9 +31,12 @@ Except the `scene`, all the objects are displayed as a popup window containing t
 - an optional content section 
 - an optional image 
 
-with the following look. 
+with the following layout.
+ 
+| [[images/popup.png|alt=Example of popup window]] | 
+|:--:| 
+| *Popup Layout* - contains description, content, and graphics |
 
-[[images/popup.png|alt=Example of popup window]]
  
 ## 2. Objects in the storyboard
 
