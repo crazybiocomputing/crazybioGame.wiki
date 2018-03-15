@@ -34,7 +34,7 @@ Except the `scene`, all the objects are displayed as a popup window containing t
 with the following layout.
  
 | [[images/popup.png|alt=Example of popup window]] | 
-|:--:| 
+|---| 
 | *Popup Layout* - contains description, content, and graphics |
 
  
