@@ -52,7 +52,7 @@ The `scene` is composed of `children` corresponding to clickable areas. Each are
    - A rectangle `["R",x,y,width,height]`
    - A polygon `["P",x0,y0,x1,y1,..., xn,yn]`
 
-For example, in this code, we are defined in the scene, two circle areas calling respectively the `id` 12 and 24.
+For example, the following scene contains two circular areas calling respectively the `id` 12 and 24.
 
 ```javascript
 {
