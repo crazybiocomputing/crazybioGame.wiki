@@ -8,28 +8,40 @@ A mini-game is described in a single JSON file termed **storyboard.json**. This 
 - machine
 - lock
 
+A **storyboard.json** is thus organized as follows:
+
+```javascript
+[
+  {"id":1, class="scene", ...},
+  {"id":5, class="item", ...},
+  {"id":17, class="target", ...},
+  {"id":22, class="machine", ...},
+  {"id":34, class="lock", ...}
+]
+```
+
 Each object is defined by a unique ID and _at minima_ contains:
-- a numerical identifier
-- a class 
-- a description
-- a graphics section
+- `id`: a numerical identifier.
+- `class` a class.
+- `description`: A comment describing the object.
+- `layout`: a section defining the popup window layout.
 
 
 ```javascript
 {
   "id": 12,
   "class":"item",
-  "description": "A cup of coffee",
-  "graphics": {
-    "path": "assets/coffeecup.jpg"
+  "description": "A cup",
+  "layout" : {
+    "title": "A cup of coffee"
   }
 }
 ```
 
 Except the `scene`, all the objects are displayed in a popup window containing a maximum of three parts:
-- a description ( **mandatory** - a single line of text)
-- an optional content section 
-- an optional image 
+- a `title` ( **mandatory** - a single line of text)
+- a `content` section [optional]
+- a `graphics` section [optional]
 
 using the following layout.
 
@@ -39,6 +51,23 @@ using the following layout.
 |---|
 | A popup contains a maximum of three sub-sections corresponding to the (i) description, (ii) content, and (iii) graphics |
 
+and the corresponding JSON ...
+
+```javascript
+...
+  "layout": {
+    "title": "Description"
+    "content": [
+      "<h3>Content</h3>",
+      "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus volutpat bibendum egestas. ",
+      "Sed euismod et tellus vel finibus. Quisque ac ipsum ut ipsum pulvinar hen.</p>"
+    ],
+    "graphics": {
+      "path": "path/filename.png"
+    }
+  }
+...
+```
 
 ## 2. Objects in the storyboard
 
