@@ -5,23 +5,30 @@
 
 ## 2. Creating the assets
 
-Inkscape is a really powerful and easy to use vectorial graphics software.
+Inkscape is a really powerful and easy to use vectorial graphics software. For this example, we just need a background image with two circles. Once the sketch is done, you have to export it as a PNG image and choose a width in the range of 600 to 800 pixels, maximum.
+
+Here is an example of what you can do...
+
+![background](images/background.jpg)
 
 ## 3. Mini-game
 
-Create a directory `mygame` and create two other files `index.html` and `storyboard.json`.
+Create a directory `mygame/`. Then, in this directory, create two files `index.html` and `storyboard.json` and a directory `assets/`.
 
 The file `index.html` contains the skeleton of a crazybiogame and is as follows:
 
 ```html
 <!DOCTYPE html>
 <head>
-<script type="text/javascript"></script>
+<script type="text/javascript" src="path/where/is/crazyBioGame/dist/crazybiogame.min.js></script>
 </head>
 <body>
 <div id="game">
 <header></header>
 </div>
+<script type="text/javascript">
+  let game = XzyBio.newGame(storyboard.json);
+</script>
 </body>
 </html>
 ```
