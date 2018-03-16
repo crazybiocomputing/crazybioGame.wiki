@@ -31,6 +31,7 @@ Each object is defined by a unique ID and _at minima_ contains:
 - `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
 - `description`: A comment describing the object.
 - `layout`: a section defining the popup window layout.
+- `params`: a parameters section defining the object's behaviour. (only for `machine` and `lock`)
 
 
 ```javascript
@@ -78,6 +79,8 @@ and the corresponding JSON ...
 ```
 
 #### 1.2.3. Parameters
+
+TODO
 
 
 ## 2. Objects in the storyboard
