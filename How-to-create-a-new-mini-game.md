@@ -1,6 +1,8 @@
-# Simple Example of a mini-game
+# Tutorial for creating a mini-game
 
 ## 1. Introduction
+
+In this tutorial, 
 
 
 ## 2. Creating the assets
