@@ -1,7 +1,9 @@
 # 
 ## 1. Storyboard
 
-A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects belonging to one of these five categories (called `class`, here):
+### 1.1 Introduction
+
+A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects &mdash; defined by a unique ID &mdash; belonging to one of these five categories (called `class`, here):
 - scene
 - item
 - target
@@ -12,17 +14,21 @@ A **storyboard.json** is thus organized as follows:
 
 ```javascript
 [
-  {"id":1, class="scene", ...},
-  {"id":5, class="item", ...},
-  {"id":17, class="target", ...},
-  {"id":22, class="machine", ...},
-  {"id":34, class="lock", ...}
+  {"id":1 , "class"="scene", ...},
+  {"id":5 , "class"="item", ...},
+  {"id":17, "class"="target", ...},
+  {"id":22, "class"="machine", ...},
+  {"id":34, "class"="lock", ...}
 ]
 ```
 
+### 1.2. Objects
+
+#### 1.2.1. Declaration
+
 Each object is defined by a unique ID and _at minima_ contains:
 - `id`: a numerical identifier.
-- `class` a class.
+- `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
 - `description`: A comment describing the object.
 - `layout`: a section defining the popup window layout.
 
@@ -37,6 +43,8 @@ Each object is defined by a unique ID and _at minima_ contains:
   }
 }
 ```
+
+#### 1.2.2. Window Layout
 
 Except the `scene`, all the objects are displayed in a popup window containing a maximum of three parts:
 - a `title` ( **mandatory** - a single line of text)
@@ -68,6 +76,9 @@ and the corresponding JSON ...
   }
 ...
 ```
+
+#### 1.2.3. Parameters
+
 
 ## 2. Objects in the storyboard
 
@@ -119,6 +130,21 @@ There are several sub-categories used in the mini-games:
 - `download`
 - `form` - using a syntax similar to the [MOODLE Gap Fill](https://docs.moodle.org/34/en/Gapfill_question_type)
 
+To select a sub-category of `machine`, the syntax is:
+```
+  "class": <category>.<sub-category>
+```
+
+In the JSON storyboard, a machine of type `download` is defined with the following syntax.
+
+```javascript
+...
+  "id": 12,
+  "class": "machine.download"
+...
+```
+
+
 #### 2.4.1. download
 
 This `machine` opens a popup window to download data (an image for Image Processing mini-games or a sequence in bioinformatics) that must be processed locally with dedicated softwares.
@@ -128,8 +154,8 @@ This `machine` opens a popup window to download data (an image for Image Process
 The `lock` is an interactive object waiting for a code (numerical or not) to trigger an action. Most of the time, this is the final exit.
 There are several sub-categories used in the mini-games:
 
-- textfield
-- numerical
-- digitlock[n] where `n` is the number of digits.
-- keypad
+- `textfield`
+- `numerical`
+- `digit[n]` where `n` is the number of digits.
+- `keypad`
 
