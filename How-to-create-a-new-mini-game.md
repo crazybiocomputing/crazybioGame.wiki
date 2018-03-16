@@ -11,6 +11,10 @@ Here is an example of what you can do...
 
 ![background](images/background.jpg)
 
+| background.png |
+|---|
+| background image created with Inskscape and exported as PNG| 
+
 ## 3. Mini-game
 
 Create a directory `mygame/`. Then, in this directory, create two files `index.html` and `storyboard.json` and a directory `assets/`.
