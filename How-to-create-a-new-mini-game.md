@@ -24,14 +24,16 @@ The file `index.html` contains the skeleton of a crazybiogame and is as follows:
 ```html
 <!DOCTYPE html>
 <head>
-<script type="text/javascript" src="path/where/is/crazyBioGame/dist/crazybiogame.min.js></script>
+<script type="text/javascript" src="path/where/is/crazyBioGame/dist/crazybiogame.min.js"></script>
 </head>
 <body>
 <div id="game">
 <header></header>
+<footer></footer>
 </div>
 <script type="text/javascript">
-  let game = XzyBio.newGame(storyboard.json);
+  let game = XzyBio.newGame('storyboard.json');
+  game.run();
 </script>
 </body>
 </html>
