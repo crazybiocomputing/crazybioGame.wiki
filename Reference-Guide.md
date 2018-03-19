@@ -9,7 +9,7 @@ A mini-game is described in a single JSON file termed **storyboard.json**. This 
 - target
 - machine
 - lock
-- sprite (all the other cases)
+- sprite (all the other cases). See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics))
 
 A **storyboard.json** is thus organized as follows:
 
