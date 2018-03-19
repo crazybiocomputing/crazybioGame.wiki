@@ -6,7 +6,7 @@
 - [[Tutorial Mini-games]]
 
 ## 2. You are a teacher/professor
-### 2.1. How to use the mini-games in you course?
+### 2.1. How to use the mini-games in your course?
 
 TODO
 ### 2.2. How to create you own mini-games?
