@@ -4,11 +4,11 @@
 ### 1.1 Introduction
 
 A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects (or nodes) &mdash; defined by a unique ID &mdash; belonging to one of these five categories (called `class`, here):
-- scene
-- item
-- target
-- machine
-- sprite (all the other cases). See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics))
+- `scene`
+- `item`
+- `target`
+- `machine`
+- `sprite` (all the other cases). See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)).
 
 A **storyboard.json** is thus organized as follows:
 
@@ -18,7 +18,7 @@ A **storyboard.json** is thus organized as follows:
   {"id":5 , "class"="item", ...},
   {"id":17, "class"="target", ...},
   {"id":22, "class"="machine", ...},
-  {"id":34, "class"="lock", ...}
+  {"id":34, "class"="lockDigit[4]", ...}
 ]
 ```
 
@@ -29,9 +29,9 @@ A **storyboard.json** is thus organized as follows:
 Each object is defined by a unique ID and _at minima_ contains:
 - `id`: a numerical identifier.
 - `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
-- `description`: A comment describing the object.
+- `description`: A comment describing the object. Not use by the crazyBioGame Engine.
 - `layout`: a section defining the popup window layout.
-- `params`: a parameters section defining the object's behaviour. (only for `machine` and `lock`)
+- `params`: a parameter section defining the object's behaviour. (only for `machine`)
 
 
 ```javascript
