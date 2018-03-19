@@ -8,7 +8,6 @@ A mini-game is described in a single JSON file termed **storyboard.json**. This 
 - item
 - target
 - machine
-- lock
 - sprite (all the other cases). See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics))
 
 A **storyboard.json** is thus organized as follows:
@@ -131,6 +130,7 @@ The `target` is an object that can interact with an `item`.
 The `machine` is an interactive object triggering an action.
 
 There are several sub-categories used in the mini-games:
+- `lock` - Dedicated machine for exit
 - `download`
 - `form` - using a syntax similar to the [MOODLE Gap Fill](https://docs.moodle.org/34/en/Gapfill_question_type)
 
@@ -148,18 +148,34 @@ In the JSON storyboard, a machine of type `download` is defined with the followi
 ...
 ```
 
+#### 2.4.1. Lock
 
-#### 2.4.1. download
+The `lock` is an interactive machine waiting for a code (numerical or not) to trigger an exit (final or to another scene/room).
+There are several sub-categories of `lock`used in the mini-games:
+
+- `lockText`
+- `lockNumerical`
+- `lockDigit[n]` where `n` is the number of digits.
+- `lockKeypad`
+
+The property `exit` is mandatory for the `machine.lock`. This is the exit code/word.
+
+```javascript
+...
+  "id": 23,
+  "class": "machine.lockDigit[4]"
+  "exit": 0000
+...
+```
+
+#### 2.4.2. Download
 
 This `machine` opens a popup window to download data (an image for Image Processing mini-games or a sequence in bioinformatics) that must be processed locally with dedicated softwares.
 
-### 2.5. Lock
+#### 2.4.3. Form
 
-The `lock` is an interactive object waiting for a code (numerical or not) to trigger an action. Most of the time, this is the final exit.
-There are several sub-categories used in the mini-games:
+TODO
 
-- `textfield`
-- `numerical`
-- `digit[n]` where `n` is the number of digits.
-- `keypad`
+### 2.5. Sprite
 
+In this category, we find all the other cases of object/nodes.
