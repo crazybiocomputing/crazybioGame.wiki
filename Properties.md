@@ -6,7 +6,7 @@ A unique numerical identifier beginning at 1 (one). The number 0 (zero) is reser
 
 ### 1.2. Property `description`
 
-A comment describing the object useful and more convenient than the ID.
+A comment describing the object. It is useful and more convenient &mdash; human readable &mdash; than the ID.
 ### 1.3. Property `layout`
 
 #### 1.3.1. Property `title`
