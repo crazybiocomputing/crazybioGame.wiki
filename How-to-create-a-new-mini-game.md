@@ -129,9 +129,18 @@ The last step is to trigger the display of the objects when the user clicks in t
   },
   {
     "id": 3,
-    "class":"lock.digitlock[4]",
+    "class":"machine.lockDigit[4]",
     "description": "A Safe...",
-    "exit": 1234
+    "layout": {
+      "title": "A Safe...",
+      "content": "Type the code... to exit",
+      "graphics": {
+        "theme": "metal"
+      }
+    },
+    "params": {
+      "exit": 1234
+    }
   }
 ]
 ```
