@@ -117,8 +117,10 @@ For example, the following scene contains two circular areas calling respectivel
   "id": 1,
   "class":"scene",
   "description": "A locked room",
-  "graphics": {
-    "path": "assets/background.jpg"
+  "display": {
+    "graphics": {
+      "path": "assets/background.jpg"
+    }
   },
   "children": [
     {
