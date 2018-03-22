@@ -30,6 +30,7 @@ Each object is defined by a unique ID and _at minima_ contains:
 - `id`: a numerical identifier.
 - `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
 - `description`: A comment describing the object. Not use by the crazyBioGame Engine.
+- `display`: a section defining how the object is displayed in the scene.
 - `layout`: a section defining the popup window layout.
 - `params`: a parameter section defining the object's behaviour. (only for `machine`)
 
@@ -47,7 +48,7 @@ Each object is defined by a unique ID and _at minima_ contains:
 
 #### 1.2.2. Window Layout
 
-Except the `scene`, all the objects are displayed in a popup window containing a maximum of three parts:
+Except the `scene`, most of the objects are available via a user interaction (pointer click) and displayed in a popup window. The window contains a maximum of three parts:
 - a `title` ( **mandatory** - a single line of text)
 - a `content` section [optional]
 - a `graphics` section [optional]
@@ -78,7 +79,22 @@ and the corresponding JSON ...
 ...
 ```
 
-#### 1.2.3. Parameters
+#### 1.2.3. Display
+
+Sometimes, the objects must be displayed in the scene (with or without user interaction). 
+
+```javascript
+...
+  "display": {
+    "position": [100,200],
+    "graphics": {
+      "path": "path/filename.png"
+    }
+  }
+...
+```
+
+#### 1.2.4. Parameters
 
 TODO
 
