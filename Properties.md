@@ -7,39 +7,61 @@ A unique numerical identifier beginning at 1 (one). The number 0 (zero) is reser
 ### 1.2. Property `description`
 
 A comment describing the object. It is useful and more convenient &mdash; human readable &mdash; than the ID.
-### 1.3. Property `layout`
 
-#### 1.3.1. Property `title`
+### 1.3. Property `display`
 
-#### 1.3.2. Property `content`
+The property `display` is used to describe how to render the object in the scene. Most of the time, this is dedicated to the `sprite` objects. 
+There are two sub-properties in this object:
+- `path`: Indicates the asset path (image, video, etc.)
+- `position`: An array containing the X,Y-coordinates of the assets (top left corner).
 
-#### 1.3.3. Property `graphics`
+### 1.4. Property `layout`
+There are three sub-properties in this object:
+- `title`: 
+- `content`:
+- `graphics`:
+
+#### 1.4.1. Property `title`
+
+#### 1.4.2. Property `content`
+
+#### 1.4.3. Property `graphics`
 
 This property defines the asset. The asset may be an image (jpg, png, svg, gif,etc.), a video or an audio file. This file must be compatible with the web standards.
 
-##### 1.3.3.1. Property `path`
+##### 1.4.3.1. Property `path`
 The asset path. 
 
-##### 1.3.3.2. Property `animate`
+##### 1.4.3.2. Property `animate`
 
 This property describes a css animation. **TODO**
 
-##### 1.3.3.3. Property `style`
+##### 1.4.3.3. Property `style`
 
-### 1.4. Property `params`
+### 1.5. Property `params`
 Specific properties of the `machine`. See section 2.2.
 
-### 1.5. Property `new_nodes`
+### 1.6. Property `new_nodes`
 Add new objects to the parent object (the `scene` the current object belongs to).
 
-### 1.6. Property `del_nodes`
+### 1.7. Property `del_nodes`
 Delete objects of the parent object (the `scene`).
 
 ## 2. Specific properties
 ### 2.1. Object `scene`
 #### 2.1.1 Property `children`
-The property `children` is an array of clickable areas. Each area is an object containing two properties `id` and `click`.
-When the  user clicks in the area defined in `click`, the object `id` is displayed/activated.
+The property `children` is an array of areas. Each area is defined as an object containing two properties `id` and the type of action (`click` or `display`).
+- Property `display`: This property `display`is set to `true` when you want to display a `sprite` in the `scene`.
+- Property `click`: When the  user clicks in the area defined in `click`, the object `id` is displayed/activated.
+
+```javascript
+...
+  "children": [
+    {"id": 23, "click": ["R",100,200,50,60]},
+    {"id": 24, "display": true}
+  ],
+...
+```
 
 ### 2.2. Object `machine`
 In the property `params`, you may configure the `machine` with the following properties.
