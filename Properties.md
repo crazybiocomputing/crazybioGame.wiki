@@ -49,6 +49,8 @@ Delete objects of the parent object (the `scene`).
 
 ## 2. Specific properties
 ### 2.1. Object `scene`
+The `scene` contains one or more **areas** defined as an array of `children`. Some of these areas just contains  displayed object and cannot be triggered by a user interaction. Other areas are **clickable** and can trigger the display of a popup window, of new object(s) or an `item`.
+
 #### 2.1.1 Property `children`
 The property `children` is an array of areas. Each area is defined as an object containing two properties `id` and the type of action (`click` or `display`).
 - Property `display`: This property `display`is set to `true` when you want to display a `sprite` in the `scene`.
@@ -73,3 +75,14 @@ This property defines the background color of the `machine`. The syntax is <kbd>
 #### 2.2.3. Property `params.theme`
 This property defines the theme of the `machine`.
 
+### 2.3. Object `item`
+
+An ̀ item` is an object that you can store in the **inventory**.
+
+### 2.4. Object `target`
+
+A `target` is an object interacting with an `item` to trigger a new action.
+
+### 2.5. Object `sprite`
+
+A `sprite` is an object existing as its own. It can be a simple decorative element or a movable element (piece of a puzzle game) but don't trigger any kind of action.
