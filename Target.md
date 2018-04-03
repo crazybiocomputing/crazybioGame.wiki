@@ -13,7 +13,7 @@ In the example below, a `target`of `id` <kbd>10</kbd> is displayed &mdash; by de
     "description": "Button 1", 
     "display": {
       "graphics": {
-        "path": "assets/button02.png",
+        "path": "assets/button01.png",
         "position": [520,514]
       }
     },
