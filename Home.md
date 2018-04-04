@@ -13,5 +13,4 @@ TODO
 
 - [[How to create a new mini-game|How to create a new mini-game]]
 - [[Mini-game Creation - The Reference|Reference Guide]]
-   - [[Mini-game Creation - Target|Target]]
 - [[Mini-game Creation - The properties |Properties]]
