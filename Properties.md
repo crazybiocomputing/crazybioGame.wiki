@@ -38,8 +38,22 @@ This property describes a css animation. **TODO**
 
 ##### 1.4.3.3. Property `style`
 
-### 1.5. Property `params`
-Specific properties of the `machine`. See section 2.2.
+### 1.5. Property `features`
+Specific properties describing the behavior of the objects. See section 2.2 for details.
+
+#### 1.5.1. Sub-property `click`
+
+Objects like `item`, `target`, and `machine` are usually not displayed in the `scene` but rather are displayed via a popup window when the user clicks at a specific location in the `scene`. This **clickable area** is defined in the property `click` as an array.
+
+- First element of the array is a character:
+   - **"C"** for circle
+   - **"R"** for rectangle
+   - **"P"** for polygon
+- Next elements of the array depend of the geometry type, the other elements of the area is:
+   - A circle `["C",x,y,radius]`
+   - A rectangle `["R",x,y,width,height]`
+   - A polygon `["P",x0,y0,x1,y1,..., xn,yn]`
+
 
 ### 1.6. Property `new_nodes`
 Add new objects to the parent object (the `scene` the current object belongs to).
@@ -53,15 +67,10 @@ The `scene` contains one or more **areas** defined as an array of `children`. So
 
 #### 2.1.1 Property `children`
 The property `children` is an array of areas. Each area is defined as an object containing two properties `id` and the type of action (`click` or `display`).
-- Property `display`: This property `display`is set to `true` when you want to display a `sprite` in the `scene`.
-- Property `click`: When the  user clicks in the area defined in `click`, the object `id` is displayed/activated.
 
 ```javascript
 ...
-  "children": [
-    {"id": 23, "click": ["R",100,200,50,60]},
-    {"id": 24, "display": true}
-  ],
+  "children": [23,24],
 ...
 ```
 
