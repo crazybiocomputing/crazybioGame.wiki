@@ -102,7 +102,9 @@ TODO
 ## 2. Objects in the storyboard
 
 - [[Mini-game Creation - Scene|Scene]]
+- [[Mini-game Creation - Item|Item]]
 - [[Mini-game Creation - Target|Target]]
+- [[Mini-game Creation - Machine|Machine]]
 
 
 
