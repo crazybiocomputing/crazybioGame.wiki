@@ -69,7 +69,8 @@ and the corresponding JSON ...
     "title": "Description"
     "content": [
       "<h3>Content</h3>",
-      "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus volutpat bibendum egestas. ",
+      "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. ",
+      "Phasellus volutpat bibendum egestas. ",
       "Sed euismod et tellus vel finibus. Quisque ac ipsum ut ipsum pulvinar hen.</p>"
     ],
     "graphics": {
