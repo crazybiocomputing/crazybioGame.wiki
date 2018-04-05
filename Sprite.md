@@ -1,3 +1,3 @@
 ## Object `sprite`
 
-In this category, we find all the other cases of object/nodes. A `sprite`is a decorative element and do not interact with the user.
+A `sprite`is the simplest object in a `scene`. It is a decorative element and do not interact with the user. In other words, we find all the other cases of object/nodes in this category. 
