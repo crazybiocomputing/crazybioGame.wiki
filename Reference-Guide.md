@@ -105,6 +105,7 @@ TODO
 - [[Mini-game Creation - Item|Item]]
 - [[Mini-game Creation - Target|Target]]
 - [[Mini-game Creation - Machine|Machine]]
+- [[Mini-game Creation - Sprite|Sprite]]
 
 
 
