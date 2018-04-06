@@ -18,5 +18,6 @@ For example, the following scene contains two **clickable** areas calling respec
 }
 ```
 
+### The object `scene.group`
 
-
+This is a _sub-scene_ within a `scene`.
