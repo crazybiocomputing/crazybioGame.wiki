@@ -6,13 +6,16 @@ There are two main families of `machines`
  - Generic machines
    - `download` - an object used to download file.
    - `form` - using a syntax similar to the [MOODLE Gap Fill](https://docs.moodle.org/34/en/Gapfill_question_type)
-   - `tile` - a _draggable_ object (puzzle pieces)
+   - `formDragDrop` 
+   - `formDropDown`
+   - `tile` - a _draggable_ object (_e.g._ puzzle pieces)
 
 - Dedicated machine for exit in the game
    - `lockDigit[n]` - 
-  - `lockNumerical[n]` - 
-  - `lockText[n]` - 
-
+   - `lockNumerical[n]` - 
+   - `lockText[n]` - 
+   - `lockKeypad`
+ 
 
 To select a sub-category of `machine`, the syntax is:
 ```
