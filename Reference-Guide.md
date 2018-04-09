@@ -24,6 +24,11 @@ A **storyboard.json** is thus organized as follows:
 
 ### 1.2. Objects/Nodes
 
+The **storyboard** describes a scenegraph [[Wikipedia]](https://en.wikipedia.org/wiki/Scene_graph) . Thus, in this data structure, objects are classified in two categories:
+
+- Group Objects containing children like `scene`, `shape`.
+- Leaf Objects like `machine`, `item`, `target`, and `sprite`.
+
 #### 1.2.1. Declaration
 
 Each object is defined by a unique ID and _at minima_ contains:
@@ -31,8 +36,7 @@ Each object is defined by a unique ID and _at minima_ contains:
 - `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
 - `description`: A comment describing the object. Not use by the crazyBioGame Engine.
 - `display`: a section defining how the object is displayed in the scene.
-- `layout`: a section defining the popup window layout.
-- `params`: a parameter section defining the object's behaviour. (only for `machine`)
+- `features`: a parameter section defining the object's behavior.
 
 
 ```javascript
@@ -40,13 +44,33 @@ Each object is defined by a unique ID and _at minima_ contains:
   "id": 12,
   "class":"item",
   "description": "A cup",
-  "layout" : {
-    "title": "A cup of coffee"
+  "features": {
+    "popup" : {
+      "title": "A cup of coffee"
   }
 }
 ```
 
-#### 1.2.2. Window Layout
+#### 1.2.2. Display
+
+Sometimes, the objects must be displayed in the scene (with or without user interaction). 
+
+```javascript
+...
+  "display": {
+    "position": [100,200],
+    "width": 512,
+    "height": 256,
+    "graphics": {
+      "path": "path/filename.png"
+    }
+  }
+...
+```
+
+#### 1.2.3. Features
+
+#### 1.2.3.1. Window Popup
 
 Except the `scene`, most of the objects are available via a user interaction (pointer click) and displayed in a popup window. The window contains a maximum of three parts:
 - a `title` ( **mandatory** - a single line of text)
@@ -65,7 +89,7 @@ and the corresponding JSON ...
 
 ```javascript
 ...
-  "layout": {
+  "popup": {
     "title": "Description"
     "content": [
       "<h3>Content</h3>",
@@ -79,26 +103,6 @@ and the corresponding JSON ...
   }
 ...
 ```
-
-#### 1.2.3. Display
-
-Sometimes, the objects must be displayed in the scene (with or without user interaction). 
-
-```javascript
-...
-  "display": {
-    "position": [100,200],
-    "graphics": {
-      "path": "path/filename.png"
-    }
-  }
-...
-```
-
-#### 1.2.4. Parameters
-
-TODO
-
 
 ## 2. Objects in the storyboard
 
