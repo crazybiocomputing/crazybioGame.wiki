@@ -4,6 +4,7 @@
 
 A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects (or nodes) &mdash; defined by a unique ID &mdash; belonging to one of these five categories (called `class`, here):
 - `scene`
+- `shape`
 - `item`
 - `target`
 - `machine`
