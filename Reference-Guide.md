@@ -5,10 +5,11 @@
 
 A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects (or nodes) &mdash; defined by a unique ID &mdash; belonging to one of these five categories (called `class`, here):
 - `scene`
-- `item`
-- `target`
-- `machine`
 - `sprite` (all the other cases). See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)).
+- `item`
+- `composite`
+- `machine`
+
 
 A **storyboard.json** is thus organized as follows:
 
@@ -16,7 +17,7 @@ A **storyboard.json** is thus organized as follows:
 [
   {"id":1 , "class"="scene", ...},
   {"id":5 , "class"="item", ...},
-  {"id":17, "class"="target", ...},
+  {"id":17, "class"="group", ...},
   {"id":22, "class"="machine", ...},
   {"id":34, "class"="lockDigit[4]", ...}
 ]
@@ -24,10 +25,10 @@ A **storyboard.json** is thus organized as follows:
 
 ### 1.2. Objects/Nodes
 
-The **storyboard** describes a scenegraph [[Wikipedia]](https://en.wikipedia.org/wiki/Scene_graph) . Thus, in this data structure, objects are classified in two categories:
+The **storyboard** describes a scene graph [[Wikipedia]](https://en.wikipedia.org/wiki/Scene_graph) . Thus, in this data structure, objects are classified in two categories:
 
-- Group Objects containing children like `scene`, `shape`.
-- Leaf Objects like `machine`, `item`, `target`, and `sprite`.
+- Group Objects containing children like `scene`, `composite`.
+- Leaf Objects like `machine`, `item`, and `sprite`.
 
 #### 1.2.1. Declaration
 
@@ -113,16 +114,17 @@ and the corresponding JSON ...
 - [[Mini-game Creation - Sprite|Sprite]]
 
 
+### 2.2. Sprite
 
-### 2.2. Item
+In this category, we find the simplest object in the `scene. There are used as decorative elements and/or as **clickable areas**.
 
-The `item` is an object that can be stored in the inventory and used later in combination with a `target`.
+### 2.3. Item
 
-### 2.3. Target
+The `item` is an object that can be stored in the inventory and used later in combination with a `sprite` or a `composite`.
 
-The `target` is an object that can interact with an `item`.
+### 2.4. Machine### 2.4. Composite
 
-### 2.4. Machine
+The `composite` is an object made of other objects like `sprite`.
 
 The `machine` is an interactive object triggering an action.
 
@@ -173,6 +175,6 @@ This `machine` opens a popup window to download data (an image for Image Process
 
 TODO
 
-### 2.5. Sprite
+### 2.5. Composite
 
-In this category, we find all the other cases of object/nodes.
+The `composite` is an object made of other objects like `sprite`.
