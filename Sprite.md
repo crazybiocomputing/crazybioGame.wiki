@@ -48,9 +48,9 @@ A **shape** `sprite` is defined as:
 - A rectangle
 - A polygon
 
-### The property `target` of a **shape** `sprite`
+### The property `target`
 
-The **shape** `sprite` &mdash; unlike the **graphics** `sprite` &mdash; can listen user events. The property `target` describes the action triggered by a user interaction &mdash; a _click_ &mdash; with or without the combination of an `item`. When **clicked**, the `target` triggers the display of **new** object(s) in the parent `scene`.
+The `sprite` can listen user events when it . The property `target` describes the action triggered by a user interaction &mdash; a _click_ &mdash; with or without the combination of an `item`. When **clicked**, the `target` triggers the display of **new** object(s) in the parent `scene`.
 
 In the example below, a `target`of `id` <kbd>10</kbd> is displayed &mdash; by default &mdash; and when it is clicked, it adds a new object (`id` <kbd>110</kbd>) in the parent `scene`.
 
