@@ -16,7 +16,7 @@ A `sprite` is displayed as a **graphics** (image, animated GIF, video, audio, et
 
 Here is an example of **graphics** `sprite`.
 
-```javascript
+```json
 ...
   {
     "id": 10,
