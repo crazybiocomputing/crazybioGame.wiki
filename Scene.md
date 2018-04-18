@@ -1,8 +1,8 @@
 ### The object `scene`
 
-The `scene` is composed of various decorative elements ( the `sprite`) and/or **clickable areas** triggering actions. These elements are described in the property `children` corresponding to an array of objects `id`.
+The `scene` is composed of various objects (`sprite`), decorative elements and/or **clickable areas** triggering actions. These objects are stored in the property `children` corresponding to an array of objects `id`.
 
-For example, the following scene contains two **clickable** areas calling respectively the `id` 12 and 24.
+For example, the following scene contains two **clickable** areas of `id` 12 and 24.
 
 ```javascript
 {
@@ -18,6 +18,6 @@ For example, the following scene contains two **clickable** areas calling respec
 }
 ```
 
-### The object `scene.group`
+### The object `scene.closeup`
 
 This is a _sub-scene_ within a `scene`.
