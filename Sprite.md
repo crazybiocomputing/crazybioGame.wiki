@@ -1,14 +1,14 @@
 ## Object `sprite`
 
-A `sprite` is the simplest object in a `scene`. In its simplest definition, it is a decorative element but it also may have basic interaction with the user. 
+A `sprite` is the basic object in a `scene`. In its simplest definition, it is a decorative element but it also may have interaction with the user. 
 
 ### Identity Properties
 
 Like the other objects, a `sprite` is defined by its:
 
-- `id`- A unique number specific of the object.
-- `class`- The object type. Here is **sprite**.
-- `description`- Few words describing the object.
+- `id` - A unique number specific of the object.
+- `class` - The object type. Here is **sprite**.
+- `description` - Few words describing the object.
 
 ### The property `display`
 
