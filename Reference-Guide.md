@@ -122,9 +122,7 @@ In this category, we find the simplest object in the `scene. There are used as d
 
 The `item` is an object that can be stored in the inventory and used later in combination with a `sprite` or a `composite`.
 
-### 2.4. Machine### 2.4. Composite
-
-The `composite` is an object made of other objects like `sprite`.
+### 2.4. Machine
 
 The `machine` is an interactive object triggering an action.
 
