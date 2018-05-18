@@ -52,7 +52,7 @@ Objects like `item`, `target`, and `machine` are usually not displayed in the `s
 - Next elements of the array depend of the geometry type, the other elements of the area is:
    - A circle `["C",x,y,radius]`
    - A rectangle `["R",x,y,width,height]`
-   - A polygon `["P",x0,y0,x1,y1,..., xn,yn]`
+   - A polygon `["P", "x0,y0 x1,y1 ... xn,yn"]`
 
 
 ### 1.6. Property `new_nodes`
