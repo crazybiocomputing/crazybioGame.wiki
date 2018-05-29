@@ -37,6 +37,9 @@ Each object is defined by a unique ID and _at minima_ contains:
 - `class`: a class among `scene`, `item`, `target`, `machine`, and `lock`.
 - `description`: A comment describing the object. Not use by the crazyBioGame Engine.
 - `display`: a section defining how the object is displayed in the scene.
+- `action`: a section defining how the object triggers actions depending of an event (mouse click, etc.).
+
+The `machine` have a specific property `features`.
 - `features`: a parameter section defining the object's behavior.
 
 
@@ -54,8 +57,13 @@ Each object is defined by a unique ID and _at minima_ contains:
 
 #### 1.2.2. Display
 
-Sometimes, the objects must be displayed in the scene (with or without user interaction). 
+The most important property of an object is the way it is displayed in the scene (with or without user interaction). 
+There are two ways to define the rendering type:
+- The sub-property `graphics` is used to indicate the media (image, video,etc.) displayed in the scene.
+- The sub-property `text` when the object is an HTML element.
 
+##### 1.2.2.1. `graphics`
+ 
 ```javascript
 ...
   "display": {
@@ -68,6 +76,28 @@ Sometimes, the objects must be displayed in the scene (with or without user inte
   }
 ...
 ```
+##### 1.2.2.2. `text`
+
+```javascript
+...
+  "display": {
+    "position": [100,200],
+    "width": 512,
+    "height": 256,
+    "text": {
+      "content": "<p>Hello World!!</p>",
+      "style": {
+        "color": "white",
+        "background": "black"
+      }
+    }
+  }
+...
+```
+
+##### 1.2.2.3. `target`
+
+In addition, a third sub-property `target`can be used to define an area sensitive to the mouse pointer.
 
 #### 1.2.3. Features
 
