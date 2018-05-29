@@ -104,9 +104,9 @@ In addition, a third sub-property `target`can be used to define an area sensitiv
 #### 1.2.3.1. Window Popup
 
 Except the `scene`, most of the objects are available via a user interaction (pointer click) and displayed in a popup window. The window contains a maximum of three parts:
-- a `title` ( **mandatory** - a single line of text)
+- a `header` ( **mandatory** - a single line of text)
 - a `content` section [optional]
-- a `graphics` section [optional]
+- a `footer` section [optional]
 
 using the following layout.
 
