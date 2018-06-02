@@ -66,11 +66,11 @@ A **shape** `sprite` is defined as:
 - A rectangle
 - A polygon
 
-### The property `target`
+### The property `action`
 
-The `sprite` can listen user events. The property `target` describes the action triggered by a user interaction &mdash; a _click_ &mdash; with or without the combination of an `item`. When **clicked**, the `target` triggers the display of **new** object(s) in the parent `scene`.
+The `sprite` can listen user events. The property `action` describes the action triggered by a user interaction &mdash; a _click_ &mdash; with or without the combination of an `item`. When **clicked**, the `target` triggers the display of **new** object(s) in the parent `scene`.
 
-In the example below, a `target`of `id` <kbd>10</kbd> is displayed &mdash; by default &mdash; and when it is clicked, it adds a new object (`id` <kbd>110</kbd>) in the parent `scene`.
+In the example below, a `action` of `id` <kbd>10</kbd> is displayed &mdash; by default &mdash; and when it is clicked, it adds a new object (`id` <kbd>110</kbd>) in the parent `scene`.
 
 ```javascript
 ...
@@ -79,14 +79,12 @@ In the example below, a `target`of `id` <kbd>10</kbd> is displayed &mdash; by de
     "class": "sprite", 
     "description": "Circle 1", 
     "display": {
-      "shape": {
-        "type": "Circle",
-        "data": [100,200,40]
+      "target": {
+        "data": ["C",100,200,40]
       }
     },
-    "target" : {
-      "if": "click",
-      "then": [
+    "action" : {
+      "onclick": [
         "new_nodes": [110]
       ]
   }, 
