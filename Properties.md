@@ -38,10 +38,11 @@ This property describes a css animation. **TODO**
 
 ##### 1.4.3.3. Property `style`
 
-### 1.5. Property `features`
+### 1.5. Property `action`
 Specific properties describing the behavior of the objects. See section 2.2 for details.
 
-#### 1.5.1. Sub-property `click`
+#### 1.5.1. The events
+##### 1.5.1. Event `onclick`
 
 Objects like `item`, `target`, and `machine` are usually not displayed in the `scene` but rather are displayed via a popup window when the user clicks at a specific location in the `scene`. This **clickable area** is defined in the property `click` as an array.
 
@@ -54,12 +55,30 @@ Objects like `item`, `target`, and `machine` are usually not displayed in the `s
    - A rectangle `["R",x,y,width,height]`
    - A polygon `["P", "x0,y0 x1,y1 ... xn,yn"]`
 
+##### 1.5.2. Event `ondisplay`
 
-### 1.6. Property `new_nodes`
+##### 1.5.3. Event `onuse`
+
+##### 1.5.4. Event `onsuccess`
+
+#### 1.5.2. The actions
+
+##### 1.5.2.1. Action `new_nodes`
+
 Add new objects to the parent object (the `scene` the current object belongs to).
 
-### 1.7. Property `del_nodes`
+##### 1.5.2.2. Action `del_nodes`
+
 Delete objects of the parent object (the `scene`).
+
+##### 1.5.2.3. Action `popup`
+
+### 1.6. Property `features`
+
+#### 1.6.1. Property `draggable`
+#### 1.6.2. Property `exit`
+#### 1.6.3. Property `download`
+#### 1.6.3. Property `form`
 
 ## 2. Specific properties
 ### 2.1. Object `scene`
