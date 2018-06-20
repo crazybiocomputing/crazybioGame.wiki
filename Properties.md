@@ -29,6 +29,18 @@ This property defines the asset. The asset may be an image (jpg, png, svg, gif,e
 The asset path. 
 ##### 1.3.3.2. Property `focus`
 
+Here is an example of a 100x100 image _"../../assets/question.png"_ whose clickable area is restricted to a circle of radius 50.
+
+```JSON 
+"display": {
+  "width": 100,
+  "height": 100,
+  "position": [150,250],
+  "graphics": {
+    "path": "../../assets/question.png",
+    "focus": ["C", 50, 50, 50]
+  }
+```
 
 #### 1.3.2. Property `text`
 
