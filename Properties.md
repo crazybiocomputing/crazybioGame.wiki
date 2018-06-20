@@ -42,25 +42,28 @@ Objects like `item`, `target`, and `machine` are usually not displayed in the `s
 Specific properties describing the behavior of the objects. See section 2.2 for details.
 
 #### 1.4.1. The events
-##### 1.4.1.1. Event `onclick`
+The events are respectively:
 
-##### 1.4.1.2. Event `ondisplay`
-
-##### 1.4.1.3. Event `onuse`
-
-##### 1.4.1.4. Event `onsuccess`
+- Event `onclick` - When a user clicks on the object
+- Event `ondisplay` - When an object is displayed
+- Event `onuse` - When an object is clicked in conjunction with an item.
+- Event `onsuccess` - When the **submit** button of a form is clicked and the answer(s) is(are) correct.
 
 #### 1.4.2. The actions
+Depending of the events fired, various actions are triggered...
 
 ##### 1.4.2.1. Action `new_nodes`
 
-Add new objects to the parent object (the `scene` the current object belongs to).
+Add/Display new objects to the parent object (the `scene` the current object belongs to).
 
 ##### 1.4.2.2. Action `del_nodes`
 
-Delete objects of the parent object (the `scene`).
+Delete/Hide objects from the parent object (the `scene`).
 
 ##### 1.4.2.3. Action `popup`
+
+Display a popup window.
+
 
 ### 1.5. Property `features`
 
