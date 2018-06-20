@@ -10,10 +10,16 @@ A comment describing the object. It is useful and more convenient &mdash; human 
 
 ### 1.3. Property `display`
 
-The property `display` is used to describe how to render the object in the scene. Most of the time, this is dedicated to the `sprite` objects. 
-There are two sub-properties in this object:
-- `path`: Indicates the asset path (image, video, etc.)
-- `position`: An array containing the X,Y-coordinates of the assets (top left corner).
+The property `display` is used to describe how to render the object in the scene. There are three different kind of rendering:
+- raster (image, animated gif, video,etc.)
+- text (html code)
+- target - a _ghost_ are defining a clickable area.
+
+**Mandatory sub-properties**:
+
+- `width`: Indicates the media  (image, video, etc.) width expressed in pixels.
+- `height`: Indicates the media (image, video, etc.) height expressed in pixels.
+- `position`: An array containing the X,Y-coordinates of the assets top-left corner expressed in pixels.
 
 #### 1.3.1. Property `graphics`
 
@@ -21,6 +27,8 @@ This property defines the asset. The asset may be an image (jpg, png, svg, gif,e
 
 ##### 1.3.3.1. Property `path`
 The asset path. 
+##### 1.3.3.2. Property `focus`
+
 
 #### 1.3.2. Property `text`
 
