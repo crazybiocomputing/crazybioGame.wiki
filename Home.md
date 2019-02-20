@@ -14,3 +14,6 @@ TODO
 - [[How to create a new mini-game|How to create a new mini-game]]
 - [[Mini-game Creation - The Reference|Reference Guide]]
 - [[Mini-game Creation - The properties |Properties]]
+
+## 3. You are a teacher/developer
+You want to add a new object in your game.
