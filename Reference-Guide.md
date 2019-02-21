@@ -1,8 +1,8 @@
 # 
 
 ##### Table of Contents  
-[Headers](#1.storyboard)  
-[Emphasis](#emphasis)  
+1. [Storyboard](#1-storyboard)  
+1.1. [Introduction](#1-1-introduction)  
 ...snip...    
 <a name="headers"/>
 ## Headers
