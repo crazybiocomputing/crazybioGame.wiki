@@ -2,7 +2,8 @@
 
 ##### Table of Contents  
 1. [Storyboard](#1-storyboard)  
-1.1. [Introduction](#1-1-introduction)  
+1.1. [Introduction](#11-introduction) 
+1.2. [Objects/Nodes](#12-objects) 
 ...snip...    
 <a name="headers"/>
 ## Headers
