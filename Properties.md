@@ -13,7 +13,7 @@ A comment describing the object. It is useful and more convenient &mdash; human 
 The property `display` is used to describe how to render the object in the scene. There are three different kind of rendering:
 - raster (image, animated gif, video,etc.)
 - text (html code)
-- target - a _ghost_ are defining a clickable area.
+- shape - a _ghost_ are defining a clickable area.
 
 **Mandatory sub-properties**:
 
