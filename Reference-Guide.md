@@ -1,10 +1,10 @@
 # 
 
 ##### Table of Contents  
-1- [Storyboard](#1-storyboard)  
+1. [Storyboard](#1-storyboard)  
   1. [Introduction](#11-introduction) 
   2. [Objects/Nodes](#12-objectsnodes)
-    1.2.1. [Declaration](#121-declaration) 
+    1. [Declaration](#121-declaration) 
 2. [Objects in the storyboard](#2-objects-in-the-storyboard)  
 
 
