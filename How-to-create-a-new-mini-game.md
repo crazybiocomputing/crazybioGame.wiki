@@ -121,12 +121,14 @@ On top of any mini-game, there is always a `scene` object defined as follows in 
   "id": 1,
   "class":"scene",
   "description": "A scene",
+  "children": [2,3],
   "media": {
     "image": "assets/background.jpg"
   }
 }
 ```
 You can see that it is defined by an id, a class, and a path of an image.
+The first thing important to remember here is the `children` property. A mini-game is built like a tree. 
 
 ## 4.2. Objects in the storyboard
 
