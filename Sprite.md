@@ -12,9 +12,9 @@ Like the other objects, a `sprite` is defined by its:
 
 ### The property `display`
 
-A `sprite` is displayed as a **graphics** (image, animated GIF, video, audio, etc.) or as a **shape** ( a _clickable area_). 
+A `sprite` is displayed as a **media** (image, animated GIF, video, audio, etc.) or as a **shape** ( a _clickable area_). 
 
-Here is an example of **graphics** `sprite`.
+Here is an example of **media** `sprite`.
 
 ```json
 ...
@@ -23,8 +23,9 @@ Here is an example of **graphics** `sprite`.
     "class": "sprite", 
     "description": "Button 1", 
     "display": {
-      "graphics": {
-        "path": "assets/button01.png",
+        "media":{
+          "image":"assets/button01.png"
+        },
         "position": [520,514],
         "width": 80,
         "height": 40
@@ -48,14 +49,22 @@ And the following **shape** `sprite` is defined as a circle-shaped clickable are
       }
     }
   }, 
+
+
 ...
 ```
-### The property `display`.`graphics`
+The general properties that you can modify are:
+- `height`: Define an height for your sprite
+- `width` : Define an width for your sprite
+- `position` XY-coordinates of the top left corner of the asset in the parent `scene`.
+
+### The property `display`.`media`
 A media &mdash; aka asset &mdash; is defined by its:
 
-- `path` Filename of the asset.
-- `width` Asset width.
-- `height` Asset height.
+- `image` Path to access to an image (`image`,`audio`,`video`,`svg`).
+- `audio` Path to access to an audio.
+- `video` Path to access to a video.
+- `svg` Path to access to an svg.
 - `position` XY-coordinates of the top left corner of the asset in the parent `scene`.
 
 ### The property `display`.`shape`
@@ -92,14 +101,20 @@ In the example below, a `action` of `id` <kbd>10</kbd> is displayed &mdash; by d
 ```
 The **clickable area* corresponds to the area covered by the `shape` or the `graphics` area.
 
-#### Sub-property `if`
+#### Sub-property `onclick`
 
-#### Sub-property `then`
+All the events attached to this object will occur when a click is made on him.
 
-An array of various actions 
+#### Sub-property `onended`
 
-- Property `new_nodes`
-- Property `del_nodes`
+All the event attached to this object will occur when the media is over. This is useful only for video and audio.
+
+
+### List of Events 
+
+- `new_nodes` : permet de créer un nouveau node à partir de l'id d'un objet du storyboard. Cet event prend un array d'un ou plusieurs id en arguments.
+- `del_nodes`: permet de supprimer un ou plusieurs nodes dans l'arborescence du jeu. Cet event prend un array d'un ou plusieurs id en arguments.
+- `play`: permet de lancer le média dont l'id est indiqué en argument. Cet event prend un array d'un id en argument.
 
 ### Property `features`
 
