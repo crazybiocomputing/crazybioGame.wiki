@@ -2,8 +2,7 @@
 
 ## 1. Introduction
 
-In this tutorial, 
-
+In this tutorial, we will cover all the things necessary to create your own mini-game with the CrazyBioComputing engine.
 
 ## 2. Creating the assets
 
@@ -26,19 +25,34 @@ The file `index.html` contains the skeleton of a crazybiogame and is as follows:
 ```html
 <!DOCTYPE html>
 <head>
-<script type="text/javascript" src="path/where/is/crazyBioGame/dist/crazybiogame.min.js"></script>
+<meta charset="utf8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+<script type="application/javascript" src="../../../javascripts/crazybiogames.js"></script>
+
+<link href='https://fonts.googleapis.com/css?family=Rock+Salt' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Lato:700' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
+
+<link rel="stylesheet" href="../../css/crazybio.css" />
+<link rel="stylesheet" href="../../css/style_crazy.css" />
+
 </head>
 <body>
-<div id="game">
-<header></header>
-<footer></footer>
-</div>
-<script type="text/javascript">
-  let game = XzyBio.newGame('storyboard.json');
-  game.run();
-</script>
+  <header id="banner">
+  </header>
+  <br>
+  <main id="main">
+  </main>
+  <footer> 
+  </footer>
+  <script type="text/javascript"> 
+    CRAZYBIOGAME.init();
+    newGame('./storyboard.json'); 
+  </script>
 </body>
 </html>
+
 ```
 
 ## 4. Storyboard.json
@@ -46,25 +60,73 @@ The file `index.html` contains the skeleton of a crazybiogame and is as follows:
 A mini-game is described in a single JSON file termed **storyboard.json**. This file is an array of various objects belonging to one of these five categories (called `class`, here):
 - scene
 - item
-- target
+- sprite
 - machine
 - lock
 
-### 4.1. The Scene
+This is the main file you need to complete with all the elements you want, to create your mini-game.
+For more information on the storyboard , you can go to the [[Storyboard page|Storyboard]] of the Documentation.
 
-On top of a game, there is always a `scene` object defined as follows in the `storyboard.json`
+Now, let's a see an example of mini-game to understand its structure.
+
+### 5. An simple example of Mini-game
+
+```javascript
+[
+  {
+    "id": 1,
+    "class":"scene",
+    "description": "A scene",
+    "children": [2,3],
+    "media": {
+      "image": "assets/background.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "class":"machine.download",
+    "description": "Download...",
+    "content": [
+      "<p>Click on the icon below to download the image... </p>",
+      "<p>...and display it in ImageJ.</p>"
+    ]
+  },
+  {
+    "id": 3,
+    "class":"machine.lockDigit[4]",
+    "description": "A Safe...",
+    "layout": {
+      "title": "A Safe...",
+      "content": "Type the code... to exit",
+      "graphics": {
+        "theme": "metal"
+      }
+    },
+    "params": {
+      "exit": 1234
+    }
+  }
+]
+```
+This is the **storyboard.json** of a mini-game where you must download an image and get a code from it, then input it in the lock to end the mini-game. 
+
+At start this might be a little bit complicated but we will decorticate the code, object by object, to make it more clear.
+
+## The Scene 
+
+On top of any mini-game, there is always a `scene` object defined as follows in the `storyboard.json`
 
 ```javascript
 {
   "id": 1,
   "class":"scene",
   "description": "A scene",
-  "graphics": {
-    "path": "assets/background.jpg"
+  "media": {
+    "image": "assets/background.jpg"
   }
 }
 ```
-
+You can see that it is defined by an id, a class, and a path of an image.
 
 ## 4.2. Objects in the storyboard
 
