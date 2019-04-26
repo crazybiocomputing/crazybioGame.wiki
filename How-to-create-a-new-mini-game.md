@@ -69,7 +69,7 @@ For more information on the storyboard , you can go to the [[Storyboard page|Sto
 
 Now, let's a see an example of mini-game to understand its structure.
 
-### 5. An simple example of Mini-game
+## 5. Learning through a simple example
 
 ```javascript
 [
@@ -93,17 +93,26 @@ Now, let's a see an example of mini-game to understand its structure.
   },
   {
     "id": 3,
-    "class":"machine.lockDigit[4]",
-    "description": "A Safe...",
-    "layout": {
-      "title": "A Safe...",
-      "content": "Type the code... to exit",
-      "graphics": {
-        "theme": "metal"
+    "class": "machine.lockNumerical",
+    "description": "TV lock channel",
+    "display": {
+      "position": [240,120],
+      "width": 120,
+      "height": 120,
+      "media": {
+        "image": "../../assets/lock_symbol.png",
+        "focus": ["C", 60, 60, 60],
+        "style": {
+          "display": "none"
+        }
       }
     },
-    "params": {
-      "exit": 1234
+    "features": {
+      "exit": 3482,
+      "message": [
+        "<p>Congratulations!!, you win. Click on the button to go to the next game.</p>"
+      ],
+      "theme": "metal"
     }
   }
 ]
@@ -112,7 +121,7 @@ This is the **storyboard.json** of a mini-game where you must download an image 
 
 At start this might be a little bit complicated but we will decorticate the code, object by object, to make it more clear.
 
-## The Scene 
+### 5.1. The Scene and the graph
 
 On top of any mini-game, there is always a `scene` object defined as follows in the `storyboard.json`
 
@@ -128,15 +137,16 @@ On top of any mini-game, there is always a `scene` object defined as follows in 
 }
 ```
 You can see that it is defined by an id, a class, and a path of an image.
-The first thing important to remember here is the `children` property. A mini-game is built like a tree. 
-
-## 4.2. Objects in the storyboard
+The first thing important to notice here is the `children` property. A mini-game is built like a tree, this is what is called the **graph** .  
+At the "root", we have a scene and from this scene, you have access to a certain number of elements in the game (the "branches"). The `children` serve to refers all the elements that you can access from this scene. They are described with their id. 
+ 
+### 5.2. Objects in the storyboard
 
 In this scene, we have two objects:
 - a `machine` for downloading the image and display it in order to read the code.
 - a `lock`to enter the code.
 
-For the `machine`,
+For the `machine`:
 
 ```javascript
 {
@@ -149,62 +159,48 @@ For the `machine`,
   ]
 }
 ```
+This is the element that allow the player to download the image. It is defined by an id, a class and a small text (`content`).
 
-For the `lock` 
+For the `lock`: 
 
 ```javascript
 {
-  "id": 3,
-  "class":"lock.digitlock[4]",
-  "description": "A Safe...",
-  "exit": 1234
-}
-```
-
-### 4.3. Connecting the objects to the scene
-
-The last step is to trigger the display of the objects when the user clicks in the respective circles. 
-
-
-### 4.4. The code
-
-```javascript
-[
-  {
-    "id": 1,
-    "class":"scene",
-    "description": "A scene",
-    "children": [
-      {"id":2, "click": ["C",100,50,20]},
-      {"id":3, "click": ["C",150,50,20]},
-    ]
-    "graphics": {
-      "path": "assets/background.jpg"
-    }
-  },
-  {
-    "id": 2,
-    "class":"machine.download",
-    "description": "Download...",
-    "content": [
-      "<p>Click on the icon below to download the image... </p>",
-      "<p>...and display it in ImageJ.</p>"
-    ]
-  },
-  {
     "id": 3,
-    "class":"machine.lockDigit[4]",
-    "description": "A Safe...",
-    "layout": {
-      "title": "A Safe...",
-      "content": "Type the code... to exit",
-      "graphics": {
-        "theme": "metal"
+    "class": "machine.lockNumerical",
+    "description": "TV lock channel",
+    "display": {
+      "position": [240,120],
+      "width": 120,
+      "height": 120,
+      "media": {
+        "image": "../../assets/lock_symbol.png",
+        "focus": ["C", 60, 60, 60],
+        "style": {
+          "display": "none"
+        }
       }
     },
-    "params": {
-      "exit": 1234
+    "features": {
+      "exit": 3482,
+      "message": [
+        "<p>Congratulations!!, you win. Click on the button to go to the next game.</p>"
+      ],
+      "theme": "metal"
     }
-  }
-]
 ```
+This is the element where the player must input the code to win the game. It is described by an id, a class, a small text and the exit code `exit`. Notice that the lock is a part of the class `machine`.
+The property `display` regroup all the informations needed to display the image of the lock such as height, width or a position.
+The property `focus` define a clickable zone to interact with, and its dimensions.
+Here, the code is a combination of 4 digit but there are others locks with other combinations.
+
+## 6. To go further
+
+This simple example don't use all the possibilities that offer the Crazybiocomputing engine. There are others objects that you can use to create your mini-game (such as sprites or items).
+All of them (and the way to use them) are described in the documentation so don't hesitate to check them.
+- [[Sprite |Sprite]]
+- [[Items |Item]]
+- [[Machine|Machine]]
+- [[Scene|Scene]]
+
+
+
