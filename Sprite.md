@@ -61,11 +61,10 @@ The general properties that you can modify are:
 ### The property `display`.`media`
 A media &mdash; aka asset &mdash; is defined by its:
 
-- `image` Path to access to an image (`image`,`audio`,`video`,`svg`).
+- `image` Path to access to an image.
 - `audio` Path to access to an audio.
 - `video` Path to access to a video.
 - `svg` Path to access to an svg.
-- `position` XY-coordinates of the top left corner of the asset in the parent `scene`.
 
 ### The property `display`.`shape`
 
