@@ -11,7 +11,7 @@ A comment describing the object. It is useful and more convenient &mdash; human 
 ### 1.3. Property `display`
 
 The property `display` is used to describe how to render the object in the scene. There are three different kind of rendering:
-- raster (image, animated gif, video,etc.)
+- media (image, animated gif, video,etc.)
 - text (html code)
 - shape - a _ghost_ are defining a clickable area.
 
@@ -21,14 +21,14 @@ The property `display` is used to describe how to render the object in the scene
 - `height`: Indicates the media (image, video, etc.) height expressed in pixels.
 - `position`: An array containing the X,Y-coordinates of the assets top-left corner expressed in pixels.
 
-#### 1.3.1. Property `graphics`
+#### 1.3.1. Property `media`
 
 This property defines the asset. The asset may be an image (jpg, png, svg, gif,etc.), a video or an audio file. This file must be compatible with the web standards.
 
-##### 1.3.3.1. Property `path`
-The asset path. 
-##### 1.3.3.2. Property `focus`
+##### 1.3.3.1. Property `image`/`audio`/`video`
+The image, audio or video path. 
 
+##### 1.3.3.2. Property `focus`
 Here is an example of a 100x100 image _"../../assets/question.png"_ whose clickable area is restricted to a circle of radius 50.
 
 ```JSON 
@@ -36,8 +36,8 @@ Here is an example of a 100x100 image _"../../assets/question.png"_ whose clicka
   "width": 100,
   "height": 100,
   "position": [150,250],
-  "graphics": {
-    "path": "../../assets/question.png",
+  "media": {
+    "image": "../../assets/question.png",
     "focus": ["C", 50, 50, 50]
   }
 ```
@@ -68,6 +68,7 @@ The events are respectively:
 - Event `ondisplay` - When an object is displayed
 - Event `onuse` - When an object is clicked in conjunction with an item.
 - Event `onsuccess` - When the **submit** button of a form is clicked and the answer(s) is(are) correct.
+- Event `onexit` - If a exit condition (not necessary an end of the game) is completed.
 
 #### 1.4.2. The actions
 Depending of the events fired, various actions are triggered...
@@ -84,6 +85,9 @@ Delete/Hide objects from the parent object (the `scene`).
 
 Display a popup window.
 
+##### 1.4.2.3. Action `change_node`
+
+Change the action `new_nodes` on a another node.
 
 ### 1.5. Property `features`
 
