@@ -137,8 +137,8 @@ and the corresponding JSON ...
       "Phasellus volutpat bibendum egestas. ",
       "Sed euismod et tellus vel finibus. Quisque ac ipsum ut ipsum pulvinar hen.</p>"
     ],
-    "graphics": {
-      "path": "path/filename.png"
+    "media": {
+      "image": "path/filename.png"
     }
   }
 ...
@@ -148,7 +148,7 @@ and the corresponding JSON ...
 
 - [[Mini-game Creation - Scene|Scene]]
 - [[Mini-game Creation - Item|Item]]
-- [[Mini-game Creation - Target|Target]]
+- [[Mini-game Creation - Switch|Switch]]
 - [[Mini-game Creation - Machine|Machine]]
 - [[Mini-game Creation - Sprite|Sprite]]
 
