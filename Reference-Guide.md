@@ -16,7 +16,7 @@ A mini-game is described in a single JSON file termed **storyboard.json**. This 
 - `scene`
 - `sprite`. See [definition in Wikipedia](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)).
 - `item`
-- `composite`
+- `switch`
 - `machine`
 
 
@@ -26,9 +26,9 @@ A **storyboard.json** is thus organized as follows:
 [
   {"id":1 , "class"="scene", ...},
   {"id":5 , "class"="item", ...},
-  {"id":17, "class"="group", ...},
+  {"id":17, "class"="switch", ...},
   {"id":22, "class"="machine", ...},
-  {"id":34, "class"="lockDigit[4]", ...}
+  {"id":34, "class"="sprite", ...}
 ]
 ```
 
@@ -36,7 +36,7 @@ A **storyboard.json** is thus organized as follows:
 
 The **storyboard** describes a scene graph [[Wikipedia]](https://en.wikipedia.org/wiki/Scene_graph) . Thus, in this data structure, objects are classified in two categories:
 
-- Group Objects containing children like `scene`, `composite`.
+- Group Objects containing children like `scene`, `switch`.
 - Leaf Objects like `machine`, `item`, and `sprite`.
 
 #### 1.2.1. Declaration
@@ -68,7 +68,7 @@ The `machine` have a specific property `features`.
 
 The most important property of an object is the way it is displayed in the scene (with or without user interaction). 
 There are two ways to define the rendering type:
-- The sub-property `graphics` is used to indicate the media (image, video,etc.) displayed in the scene.
+- The sub-property `media` is used to indicate the media (image, video,etc.) displayed in the scene.
 - The sub-property `text` when the object is an HTML element.
 
 ##### 1.2.2.1. `graphics`
@@ -79,8 +79,8 @@ There are two ways to define the rendering type:
     "position": [100,200],
     "width": 512,
     "height": 256,
-    "graphics": {
-      "path": "path/filename.png"
+    "media": {
+      "image": "path/filename.png"
     }
   }
 ...
